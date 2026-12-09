@@ -17,7 +17,7 @@ int main() {
     tong_tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + (long long)(k - 200) * 2536;
   }
   else if (k <= 400){
-    tong_tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + (long long)(k - 300) * 2834:
+    tong_tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + (long long)(k - 300) * 2834;
   }
   else {
     tong_tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 100LL * 2536 + 100LL * 2834 + 2927LL * (k - 400);
