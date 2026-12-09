@@ -13,6 +13,6 @@ int main() {
   else {
     tien = (long)(15000 + 4 * 13000 + (d - 5) * 11000);
   }
-  printf("%ld" , tien )
+  printf("%ld" , tien);
   return 0;
 }
