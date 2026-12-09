@@ -2,7 +2,7 @@
 
 int main() {
   int k;
-  scanf ("%d" &k);
+  scanf ("%d" , &k);
   long long tong_tien = 0;
   if (k<= 50){
     tong_tien = (long long)k * 1678;
