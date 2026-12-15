@@ -34,6 +34,6 @@ int main() {
   if (hop_le)
     printf("VALID");
   else
-    printf("INVALID")
+    printf("INVALID");
   return 0;
 }
