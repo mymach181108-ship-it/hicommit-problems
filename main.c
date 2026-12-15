@@ -10,7 +10,7 @@ int main() {
     printf("B+\n");
   }
   else if (dtb >= 7.0 && dtb < 8.0){
-    printf("B\n")
+    printf("B\n");
   }
   else if (dtb >= 6.5 && dtb < 7.0){
     printf("C+\n");
@@ -21,7 +21,7 @@ int main() {
   else if (dtb >= 5.0 && dtb < 5.5){
     printf("D+\n");
   }
-  else if (dtb >= 4. && dtb < 5.0){
+  else if (dtb >= 4.0 && dtb < 5.0){
     printf("D\n");
   }
   else {
