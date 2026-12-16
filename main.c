@@ -17,7 +17,7 @@ int main() {
   if (laNguyenTo == 1){
     printf("YES");
   }else {
-    printf("NO")
+    printf("NO");
   }
   return 0;
 }
