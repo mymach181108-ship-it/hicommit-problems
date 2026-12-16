@@ -10,10 +10,10 @@ int main() {
       duong++;
     }
     else if (x < 0){
-      am++
+      am++;
     }
     else {
-      bang0++
+      bang0++;
     }
   }
   printf("%d %d %d", duong, am, bang0);
