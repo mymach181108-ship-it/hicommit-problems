@@ -10,7 +10,7 @@ int main() {
     for (i = 2; i * i <= n; i++){
       if (n % i == 0){
         laNguyenTo = 0;
-        break
+        break;
       }
     }
   }
